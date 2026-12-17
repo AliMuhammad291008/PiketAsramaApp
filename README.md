@@ -1,2 +1,2 @@
 # PiketAsramaApp
-Aplikasi Piket Asrama untuk Asrama Al-Madaniperiode 2026-2027 
+Aplikasi Piket Asrama untuk Asrama Al-Madani periode 2026-2027 
